@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Car Models</title>
+  <link rel="stylesheet" href="rent.css"/>
+</head>
+<body>
+    <header>
+    <div class="navbar">
+    <div class="logo"><img src="./image/logo.png" alt="">Rentals</div>
+    <div class="nav-right">
+      <div class="search-icon" id="searchIcon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </div>
+    <nav id="nav-links">
+      <a href="./index.html">Home</a>
+      <a href="./sale.html">Sale</a>
+      <a href="#payment">Payment</a>
+    </nav>
+    </header>
+
+<!-- Search Modal -->
+<div class="search-modal" id="searchModal">
+  <div class="search-modal-content">
+    <div class="search-header">
+      <h2>Search Our Fleet</h2>
+      <button class="close-search" id="closeSearch">&times;</button>
+    </div>
+    <div class="search-input-container">
+      <input type="text" id="searchInput" placeholder="Search by car name, category, or model..." autocomplete="off">
+      <div class="search-icon-input">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+    <div class="search-results" id="searchResults">
+      <div class="search-categories">
+        <h3>Categories</h3>
+        <div class="category-tags">
+          <span class="category-tag" data-category="sedans">Sedans</span>
+          <span class="category-tag" data-category="suvs">SUVs</span>
+          <span class="category-tag" data-category="vans">Vans & Buses</span>
+        </div>
+      </div>
+      <div class="search-cars">
+        <h3>Available Cars</h3>
+        <div class="cars-grid" id="carsGrid">
+          <!-- Cars will be populated by JavaScript -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <section id="rental" class="car-slider fade-in">
+    <h1 class="fade-in-up">For Rentals</h1>
+    <!-- Categories -->
+    <div class="categories fade-in-up">
+      <button class="category-btn active" data-category="sedans">Sedans</button>
+      <button class="category-btn" data-category="suvs">SUVs</button>
+      <button class="category-btn" data-category="vans">Vans & Buses</button>
+    </div>
+
+    <!-- Slider -->
+    <div class="slider-container fade-in-scale">
+      <button class="arrow left" aria-label="Previous">&#10094;</button>
+
+      <div class="slider-track" id="slider-track">
+        <!-- ===== SEDANS ===== -->
+        <div class="car-card sedans fade-in" data-price="80000">
+          <img src="./image/Toyota camry 2014.jpg" alt="Toyota camry">
+          <h3>Toyota Camry 2014 </h3>
+          <p>Comfortable and efficient. Perfect for city rides or business trips.</p>
+          <div class="thumbs">
+            <a href="./image/camry 1.jpg" target="_blank"> <img src="./image/camry 1.jpg" alt="overview"></a>
+            <a href="./image/camry 2.jpg" target="_blank"> <img src="./image/camry 2.jpg" alt="overview"></a>
+            <a href="./image/camry 3.jpg" target="_blank"> <img src="./image/camry 3.jpg" alt="overview"></a>
+          </div>
+        </div>
+        
+        <div class="car-card sedans fade-in"  data-price="100000">
+          <img src="./image/lexus es.jpg" alt="Lexus es350">
+          <h3>Lexus ES350 2014 </h3>
+          <p>Luxury sedan with smooth performance and refined comfort.</p>
+          <div class="thumbs">
+            <a href="./image/lexus 1.jpg" target="_blank"> <img src="./image/lexus 1.jpg" alt="overview"></a>
+            <a href="./image/lexus 2.jpg" target="_blank"> <img src="./image/lexus 2.jpg" alt="overview"></a>
+            <a href="./image/lexus 3.jpg" target="_blank"> <img src="./image/lexus 3.jpg" alt="overview"></a>
+          </div>
+        </div>
+<!-- 
+        <div class="car-card sedans fade-in">
+          <img src="./image/corolla.png" alt="Honda Accord" data-price=" 100000">
+          <h3>Lexus ES350 2014 </h3>
+          <p>Luxury sedan with smooth performance and refined comfort.</p>
+          <div class="thumbs"></div>
+        </div> -->
+        
+
+        <!-- ===== SUVS ===== -->
+        <div class="car-card suvs fade-in" data-price="150000">
+          <div class="media">
+            <video src="./Video/Toyota Prado 2019.mp4" controls autoplay loop muted></video>
+          </div>
+          <h3>Toyota Prado 2019</h3>
+          <p>Rugged, reliable, and stylish. Perfect for road trips or official use</p>
+          <div class="thumbs">
+            <a href="./image/2019 image1.jpg" target="_blank"> <img src="./image/2019 image1.jpg" alt=""></a>
+            <a href="./image/2019 image2.jpg" target="_blank"> <img src="./image/2019 image2.jpg" alt=""></a>
+          </div>
+        </div>
+        <div class="car-card suvs fade-in" data-price="150000">
+          <div class="media">
+            <video src="./Video/toyota prado 2020.mp4" autoplay muted loop controls playsinline preload="metadata"></video>
+          </div>
+          <h3>Toyota Prado 2020</h3>
+          <p>Modern design with smooth performance. Great balance of comfort and strength.</p>
+          <div class="thumbs">
+            <a href="./image/2020 img1.jpg" target="_blank"><img src="./image/2020 img1.jpg" alt=""></a>
+            
+            <a href="./image/2020 img3.jpg" target="_blank"><img src="./image/2020 img3.jpg" alt=overview""></a>
+            <a href="./image/2020 img4.jpg" target="_blank"><img src="./image/2020 img4.jpg" alt="overview"></a>
+            
+          </div>
+        </div>
+        <div class="car-card suvs fade-in" data-price="200000">
+          <div class="media">
+            <img src="./image/prado 2022.jpg" alt="Prado 2022">
+          </div>
+          <h3>Toyota Prado 2022</h3>
+          <p>Updated luxury, advanced safety, and powerful drive for long journeys.</p>
+          <div class="thumbs">
+            <a href="./image/2022 img1.jpg" target="_blank"><img src="./image/2022 img1.jpg" alt="overview">
+            </a>
+            <a href="./image/2022 img2.jpg" target="_blank"><img src="./image/2022 img2.jpg" alt="overview">
+            </a>
+            <a href="./image/2022 img3.jpg" target="_blank"><img src="./image/2022 img3.jpg" alt="overview">
+            </a>
+            <a href="./image/2022 img4.jpg" target="_blank"><img src="./image/2022 img4.jpg" alt="overview">
+            </a>
+          </div>
+        </div>
+        
+        <div class="car-card suvs fade-in" data-price= "500000">
+          <div class="media">
+            <video src="./Video/prado 2024.mp4" controls autoplay loop muted playsinline preload="metadata"></video>
+          </div>
+          <h3>Toyota Prado 2024</h3>
+          <p> Latest generation Prado  unmatched comfort, tech, and prestige.</p>
+          <div class="thumbs">
+            <a href="./image/pardo 2024 img1.jpg" target="_blank"><img src="./image/pardo 2024 img1.jpg" alt="Interior"></a>
+            <a href="./image/prado 2024 img2.jpg" target="_blank"><img src="./image/prado 2024 img2.jpg" alt="Interior"></a>
+          </div>
+        </div>
+
+        <div class="car-card suvs fade-in" data-price= "200000">
+          <div class="media">
+            <video src="./Video/Lexus gx 2017.mp4" controls autoplay muted loop></video>
+          </div>
+          <h3>Lexus GX460 2017</h3>
+          <p>Luxury SUV with off-road capability. A true statement of class.</p>
+          <div class="thumbs">
+            <a href="./image/lexus gx1.jpg" target="_blank"> <img src="./image/lexus gx1.jpg" alt="Interior"></a>
+            <a href="./image/lexus gx2.jpg" target="_blank"> <img src="./image/lexus gx2.jpg" alt="Interior"></a>
+            <a href="./image/lexus gx3.jpg" target="_blank"> <img src="./image/lexus gx3.jpg" alt="Interior"></a>
+            <a href="./image/lexus gx5.jpg" target="_blank"> <img src="./image/lexus gx5.jpg" alt="Interior"></a>
+          </div>
+        </div>
+
+        <div class="car-card suvs fade-in" data-price= "350000">
+          <div class="media">
+            <video src="./Video/benz ml350.mp4"></video>
+          </div>
+          <h3>Mercedes Benz ML350 2014</h3>
+          <p>German engineering with style and performance. A comfortable executive ride.</p>
+          <div class="thumbs">
+            <a href="./image/benz ml350  img1.jpg" target="_blank"><img src="./image/benz ml350  img1.jpg" alt="overview"></a>
+            <a href="./image/benz ml350  img2.jpg" target="_blank"><img src="./image/benz ml350  img2.jpg" alt="overview"></a>
+            <a href="./image/benz ml350  img3.jpg" target="_blank"><img src="./image/benz ml350  img3.jpg" alt="overview"></a>
+            <a href="./image/benz ml350  img4.jpg" target="_blank"><img src="./image/benz ml350  img4.jpg" alt="overview"></a>
+          </div>
+        </div>
+
+        <div class="car-card suvs fade-in" data-price= " 400000">
+          <div class="media">
+            <img src="./image/land cruiser.jpg" alt="Land cruiser">
+          </div>
+          <h3>Toyota Land Cruiser 2020</h3>
+          <p>Bold, powerful, and built to handle any terrain in style.</p>
+          <div class="thumbs">
+            <a href="./image/land cruiser img1.jpg"><img src="./image/land cruiser img1.jpg" alt="overview"></a>
+            <a href="./image/land cruiser img2.jpg"><img src="./image/land cruiser img2.jpg" alt="overview"></a>
+          </div>
+        </div>
+
+        <div class="car-card suvs fade-in" data-price= "500000">
+          <div class="media">
+            <img src="./image/land cruiser 2023.jpg" alt="Land cruiser 2023">
+          </div>
+          <h3>Toyota Land Cruiser 2023</h3>
+          <p>The latest Land Cruiser  iconic, luxurious, and tough.</p>
+          <div class="thumbs">
+            <a href="./image/lcruiser 2023 1.jpg"><img src="./image/lcruiser 2023 1.jpg" alt="overview"></a>
+            <a href="./image/lcruiser 2023 2.jpg"><img src="./image/lcruiser 2023 2.jpg" alt="overview"></a>
+            <a href="./image/lcruiser 3.jpg"><img src="./image/lcruiser 3.jpg" alt="overview"></a>
+          </div>
+        </div>
+
+        <div class="car-card suvs fade-in" data-price= "700000">
+          <div class="media">
+            <img src="./image/Gle 450.jpg" alt="Benz Gle 450">
+          </div>
+          <h3>Mercedes Benz GLE 450</h3>
+          <p>Luxury at its finest. Spacious, powerful, and fitted with advanced tech.</p>
+          <div class="thumbs">
+            <a href="./image/gle 450 1.jpg"><img src="./image/gle 450 1.jpg" alt="overview"></a>
+            <a href="./image/gle 450 2.jpg"><img src="./image/gle 450 2.jpg" alt="overview"></a>
+            <a href="./image/gle 450 3.jpg"><img src="./image/gle 450 3.jpg" alt="overview"></a>
+          </div>
+        </div>
+
+        <div class="car-card suvs fade-in" data-price= " 150000">
+          <div class="media">
+            <img src="./image/Highlander.jpg" alt="Toyota Highlander">
+          </div>
+          <h3>Toyota Highlander 2018 </h3>
+          <p>Family-friendly SUV with space, comfort, and a smooth ride.</p>
+          <div class="thumbs">
+            <a href="./image/Highlander 1.jpg"><img src="./image/Highlander 1.jpg" alt="overview"></a>
+            <a href="./image/highlander 2.jpg"><img src="./image/highlander 2.jpg" alt="overview"></a>
+            <a href="./image/highlander 3.jpg"><img src="./image/highlander 3.jpg" alt="overview"></a>
+            <a href="./image/highlander 4.jpg"><img src="./image/high;ander 4.jpg" alt="overview"></a>
+          </div>
+        </div>
+
+        <!-- <div class="car-card suvs fade-in" data-price= "1299999">
+          <div class="media">
+            <img src="images/suv4.png" alt="Toyota Highlander">
+          </div>
+          <h3>Toyota Highlander</h3>
+          <p>Spacious 7-seater for families.</p>
+          <div class="thumbs"></div>
+        </div> -->
+
+
+        <!-- ===== VANS & BUSES ===== -->
+        <div class="car-card vans fade-in">
+          <img src="./image/mercedes sprinter bus.png" alt="Mercedes Sprinter">
+          <h3>Mercedes Sprinter</h3>
+          <p>Spacious, ideal for groups.</p>
+          <div class="thumbs"></div>
+        </div>
+        <div class="car-card vans fade-in">
+          <img src="images/van2.png" alt="Toyota Hiace">
+          <h3>Toyota Hiace</h3>
+          <p>Reliable transport for business.</p>
+          <div class="thumbs"></div>
+        </div>
+        <div class="car-card vans fade-in">
+          <img src="images/van3.png" alt="Ford Transit">
+          <h3>Ford Transit</h3>
+          <p>Versatile cargo & people mover.</p>
+          <div class="thumbs"></div>
+        </div>
+        <div class="car-card vans fade-in">
+          <img src="images/van4.png" alt="Hyundai H1">
+          <h3>Hyundai H1</h3>
+          <p>Comfortable and practical.</p>
+          <div class="thumbs"></div>
+        </div>
+      </div>
+
+      <button class="arrow right" aria-label="Next">&#10095;</button>
+    </div>
+  </section>
+  
+
+
+  <section id="payment">
+    <div class="form-container" id="rentalForm">
+  <h2>Car Rental Payment Form</h2>
+  <form id="rentalPaymentForm">
+    <input type="text" id="rentalName" placeholder="Full Name" required>
+    <input type="text" id="rentalAccountName" placeholder="Account Name" required>
+    <input type="text" id="rentalDuration" placeholder="Rental Duration (e.g. 3 days)" >
+    <input type="text" id="rentalCar" placeholder="Car Selected" required>
+    <input type="number" id="rentalAmount" placeholder="Amount Paid" required>
+    <input type="text" id="rentalAddress" placeholder="Delivery Address" required>
+    <input type="tel" id="rentalPhone" placeholder="Phone Number" required>
+    <textarea id="rentalMessage" placeholder="Additional Details (optional)"></textarea>
+    <button type="submit">Send Rental Details via WhatsApp</button>
+  </form>
+</div>
+
+  </section>
+  
+
+<script>
+
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("nav-links");
+
+hamburger.addEventListener("click", () => {
+  navLinks.classList.toggle("show");
+});
+
+    // Elements
+const track = document.getElementById('slider-track');
+const categoryBtns = document.querySelectorAll('.category-btn');
+const arrowPrev = document.querySelector('.arrow.left');
+const arrowNext = document.querySelector('.arrow.right');
+
+let currentCategory = 'sedans';
+let currentIndex = 0;       // index of first visible card in the current view
+let itemsPerView = 4;       // recalculated on resize
+let maxIndex = 0;           // recalculated after filter
+
+function getVisibleCards() {
+  // Only cards of the current category (others are display:none via CSS toggle)
+  return Array.from(track.children).filter(el => el.classList.contains(currentCategory));
+}
+
+function applyCategory(cat) {
+  currentCategory = cat;
+  currentIndex = 0;
+
+  // Toggle visibility by category using inline style (keeps content in HTML/CSS)
+  Array.from(track.children).forEach(card => {
+    if (card.classList.contains(cat)) {
+      card.style.display = '';      // show
+      // Ensure fade-in elements become visible when the category is shown
+      card.classList.add('visible');
+    } else {
+      card.style.display = 'none';  // hide
+    }
+  });
+
+  // Active button state
+  categoryBtns.forEach(b => b.classList.toggle('active', b.dataset.category === cat));
+
+  // Recompute layout metrics & render
+  recalc();
+  render();
+}
+
+function recalc() {
+  const cards = getVisibleCards();
+  if (cards.length === 0) { maxIndex = 0; return; }
+
+  // Use the first visible card to compute width
+  const cardWidth = cards[0].getBoundingClientRect().width + 8 /* gap */;
+  const containerWidth = document.querySelector('.slider-container').getBoundingClientRect().width - (56 * 2);
+  // items per view (guard at least 1)
+  itemsPerView = Math.max(1, Math.floor(containerWidth / cardWidth));
+
+  // Max starting index so we don't scroll past the last full view
+  maxIndex = Math.max(0, cards.length - itemsPerView);
+  // Clamp current index in bounds
+  currentIndex = Math.min(currentIndex, maxIndex);
+}
+
+function render() {
+  const cards = getVisibleCards();
+  if (cards.length === 0) { track.style.transform = 'translateX(0)'; return; }
+
+  // Compute card width again for accurate pixel shift
+  const cardWidth = cards[0].getBoundingClientRect().width + 8 /* gap */;
+  const shift = currentIndex * cardWidth;
+  track.style.transform = `translateX(-${shift}px)`;
+}
+
+function next() {
+  // Wrap infinitely across views
+  if (maxIndex === 0) return; // nothing to slide
+  currentIndex = (currentIndex + 1) % (maxIndex + 1);
+  render();
+}
+
+function prev() {
+  if (maxIndex === 0) return;
+  currentIndex = (currentIndex - 1 + (maxIndex + 1)) % (maxIndex + 1);
+  render();
+}
+
+// Event listeners
+arrowNext.addEventListener('click', next);
+arrowPrev.addEventListener('click', prev);
+
+categoryBtns.forEach(btn => {
+  btn.addEventListener('click', () => applyCategory(btn.dataset.category));
+});
+
+// Recalculate on resize (responsive columns)
+window.addEventListener('resize', () => {
+  recalc();
+  render();
+});
+
+// Init on load
+applyCategory('sedans');
+
+
+// Editable car-price mapping (you can add/remove here). Must be valid JSON.
+// Tip: You can also set a per-card price via data-price="12345" on .car-card.
+
+
+let priceByCarName = {};
+try {
+  if (typeof priceConfigJSON === 'string') {
+    priceByCarName = JSON.parse(priceConfigJSON);
+  } else {
+    priceByCarName = {};
+  }
+} catch (e) {
+  console.warn('Invalid priceConfigJSON:', e);
+  priceByCarName = {};
+}
+
+function formatNaira(amount) {
+  try {
+    return new Intl.NumberFormat('en-NG').format(amount);
+  } catch (_) {
+    return amount.toString();
+  }
+}
+
+function addPriceButtons() {
+  const cards = document.querySelectorAll('.car-card');
+  cards.forEach(card => {
+    const nameEl = card.querySelector('h3');
+    if (!nameEl) return;
+    const carName = nameEl.textContent.trim();
+    // Priority: data-price on card > JSON config > undefined
+    const dataPrice = card.getAttribute('data-price');
+    const price = dataPrice ? Number(dataPrice) : priceByCarName[carName];
+    if (!price) return;
+
+    // Avoid duplicates if function runs more than once
+    if (card.querySelector('.price-button')) return;
+
+    const btn = document.createElement('button');
+    btn.className = 'price-button';
+    btn.type = 'button';
+    btn.dataset.car = carName;
+    btn.dataset.price = String(price);
+    btn.textContent = `${carName}: ₦${formatNaira(price)} / day`;
+
+    btn.addEventListener('click', () => {
+      const amountInput = document.getElementById('rentalAmount');
+      const carInput = document.getElementById('rentalCar');
+      if (amountInput) amountInput.value = btn.dataset.price || '';
+      if (carInput) carInput.value = btn.dataset.car || '';
+      document.getElementById('payment')?.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    card.appendChild(btn);
+  });
+}
+
+// Run after initial layout
+window.addEventListener('load', addPriceButtons);
+
+
+function populateThumbnails() {
+  document.querySelectorAll('.car-card').forEach(card => {
+    const name = card.querySelector('h3')?.textContent?.trim();
+    const container = card.querySelector('.thumbs');
+    if (!name || !container) return;
+    // If author already provided thumbnails in HTML, do not override
+    if (container.children.length > 0) return;
+    const photos = interiorPhotos[name] || [];
+    photos.slice(0,3).forEach(src => {
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = `${name} interior`;
+      container.appendChild(img);
+    });
+  });
+}
+
+window.addEventListener('load', populateThumbnails);
+
+// On-scroll fade observer
+const fadeObserverOptions = { threshold: 0.15, rootMargin: '0px 0px -10% 0px' };
+const fadeObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      fadeObserver.unobserve(entry.target);
+    }
+  });
+}, fadeObserverOptions);
+
+document.querySelectorAll('.fade-in, .fade-in-up, .fade-in-left, .fade-in-right, .fade-in-scale').forEach(el => {
+  fadeObserver.observe(el);
+});
+
+// --- Gallery configuration (main media + thumbnails) ---
+const galleryData = {
+  'Toyota Prado 2019': {
+    media: { type: 'video', src: './Video/Toyota Prado 2019.mp4', poster: './image/2019 image1.jpg' },
+    thumbs: ['./image/2019 image1.jpg','./image/2019 image2.jpg']
+  },
+  'Toyota Prado 2020': {
+    media: { type: 'video', src: './Video/toyota prado 2020.mp4', poster: './image/2020 img1.jpg' },
+    thumbs: ['./image/2020 img1.jpg','./image/2020 img3.jpg','./image/2020 img4.jpg']
+  },
+  'Toyota Prado 2022': {
+    media: { type: 'image', src: './image/prado 2022.jpg' },
+    thumbs: ['./image/2022 img1.jpg','./image/2022 img2.jpg','./image/2022 img3.jpg','./image/2022 img4.jpg']
+  },
+  'Toyota Prado 2024': {
+    media: { type: 'video', src: './Video/prado 2024.mp4', poster: './image/2022 img1.jpg' },
+    thumbs: []
+  },
+  'Toyota Highlander': {
+    media: { type: 'image', src: 'images/suv4.png' },
+    thumbs: []
+  }
+};
+
+function applyVideoAttrs(video, poster) {
+  if (!video) return;
+  video.muted = true;
+  video.setAttribute('muted', '');
+  video.setAttribute('playsinline', '');
+  video.setAttribute('autoplay', '');
+  video.setAttribute('loop', '');
+  video.setAttribute('controls', '');
+  video.setAttribute('preload', 'metadata');
+  if (poster) video.setAttribute('poster', poster);
+}
+
+function hydrateGallery() {
+  document.querySelectorAll('.car-card').forEach(card => {
+    const name = card.querySelector('h3')?.textContent?.trim();
+    if (!name) return;
+    const config = galleryData[name];
+    if (!config) return;
+
+    // Media
+    const mediaWrap = card.querySelector('.media');
+    if (mediaWrap && mediaWrap.children.length === 0) {
+      if (config.media?.type === 'video') {
+        const v = document.createElement('video');
+        v.src = config.media.src;
+        applyVideoAttrs(v, config.media.poster);
+        mediaWrap.appendChild(v);
+      } else if (config.media?.type === 'image') {
+        const img = document.createElement('img');
+        img.src = config.media.src;
+        img.alt = name;
+        mediaWrap.appendChild(img);
+      }
+    }
+
+    // Thumbs
+    const thumbs = card.querySelector('.thumbs');
+    if (thumbs && thumbs.children.length === 0 && Array.isArray(config.thumbs)) {
+      config.thumbs.forEach(src => {
+        const a = document.createElement('a');
+        a.href = src;
+        a.target = '_blank';
+        const t = document.createElement('img');
+        t.src = src;
+        t.alt = `${name} thumb`;
+        a.appendChild(t);
+        thumbs.appendChild(a);
+      });
+    }
+  });
+
+  // Enable thumb click to swap main media (image-only swap)
+  document.querySelectorAll('.car-card .thumbs img').forEach(img => {
+    img.addEventListener('click', (e) => {
+      const card = e.target.closest('.car-card');
+      const mediaWrap = card?.querySelector('.media');
+      if (!mediaWrap) return;
+      // Replace media with clicked image
+      mediaWrap.innerHTML = '';
+      const big = document.createElement('img');
+      big.src = img.src;
+      big.alt = card.querySelector('h3')?.textContent?.trim() || '';
+      mediaWrap.appendChild(big);
+    });
+  });
+}
+
+window.addEventListener('load', hydrateGallery);
+
+
+// Rental form submission
+document.getElementById("rentalPaymentForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let name = document.getElementById("rentalName").value;
+  let account = document.getElementById("rentalAccountName").value;
+  let duration = document.getElementById("rentalDuration").value;
+  let amount = document.getElementById("rentalAmount").value;
+  let address = document.getElementById("rentalAddress").value;
+  let phone = document.getElementById("rentalPhone").value;
+  let details = document.getElementById("rentalMessage").value;
+
+  let message = `Rental Payment Confirmation:%0A
+  Full Name: ${name}%0A
+  Account Name: ${account}%0A
+  Rental Duration: ${duration}%0A
+  Amount Paid: ${amount}%0A
+  Address: ${address}%0A
+  Phone: ${phone}%0A
+  Additional Details: ${details}%0A%0A
+  Please attach your payment receipt below.`;
+
+  let whatsappNumber = "2349129378349"; // Change to your business number
+  let url = `https://wa.me/${whatsappNumber}?text=${message}`;
+  window.open(url, "_blank");
+});
+
+// Buying form submission
+document.getElementById("buyingPaymentForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let name = document.getElementById("buyingName").value;
+  let account = document.getElementById("buyingAccountName").value;
+  let amount = document.getElementById("buyingAmount").value;
+  let address = document.getElementById("buyingAddress").value;
+  let phone = document.getElementById("buyingPhone").value;
+  let details = document.getElementById("buyingMessage").value;
+
+  let message = `Purchase Payment Confirmation:%0A
+  Full Name: ${name}%0A
+  Account Name: ${account}%0A
+  Amount Paid: ${amount}%0A
+  Address: ${address}%0A
+  Phone: ${phone}%0A
+  Additional Details: ${details}%0A%0A
+  Please attach your payment receipt below.`;
+
+  let whatsappNumber = "2349129378349"; // Change to your business number
+  let url = `https://wa.me/${whatsappNumber}?text=${message}`;
+  window.open(url, "_blank");
+});
+
+
+  </script>
+
+  <!-- Search Functionality -->
+  <script>
+    /* Search Functionality */
+    const searchIcon = document.getElementById('searchIcon');
+    const searchModal = document.getElementById('searchModal');
+    const closeSearch = document.getElementById('closeSearch');
+    const searchInput = document.getElementById('searchInput');
+    const carsGrid = document.getElementById('carsGrid');
+    const categoryTags = document.querySelectorAll('.category-tag');
+
+    // Build car data dynamically from existing cards (including price from data-price)
+    const carData = Array.from(document.querySelectorAll('.car-card')).map(card => {
+      const name = card.querySelector('h3')?.textContent?.trim() || '';
+      const description = card.querySelector('p')?.textContent?.trim() || '';
+      const category = ['sedans','suvs','vans'].find(c => card.classList.contains(c)) || 'suvs';
+      const rawPrice = card.getAttribute('data-price');
+      const price = rawPrice ? Number(String(rawPrice).replace(/[^0-9.]/g, '')) : undefined;
+      return { name, category, description, price };
+    });
+
+    // Open search modal
+    searchIcon.addEventListener('click', () => {
+      searchModal.classList.add('active');
+      searchInput.focus();
+      displayAllCars();
+    });
+
+    // Close search modal
+    closeSearch.addEventListener('click', () => {
+      searchModal.classList.remove('active');
+      searchInput.value = '';
+    });
+
+    // Close modal when clicking outside
+    searchModal.addEventListener('click', (e) => {
+      if (e.target === searchModal) {
+        searchModal.classList.remove('active');
+        searchInput.value = '';
+      }
+    });
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && searchModal.classList.contains('active')) {
+        searchModal.classList.remove('active');
+        searchInput.value = '';
+      }
+    });
+
+    // Search functionality
+    searchInput.addEventListener('input', (e) => {
+      const query = e.target.value.toLowerCase().trim();
+      if (query === '') {
+        displayAllCars();
+      } else {
+        searchCars(query);
+      }
+    });
+
+    // Category filter inside modal
+    categoryTags.forEach(tag => {
+      tag.addEventListener('click', () => {
+        const category = tag.dataset.category;
+        filterByCategory(category);
+        categoryTags.forEach(t => t.classList.remove('active'));
+        tag.classList.add('active');
+      });
+    });
+
+    function displayAllCars() {
+      carsGrid.innerHTML = '';
+      carData.forEach(car => {
+        const carElement = createCarElement(car);
+        carsGrid.appendChild(carElement);
+      });
+    }
+
+    function searchCars(query) {
+      const filteredCars = carData.filter(car => 
+        car.name.toLowerCase().includes(query) ||
+        car.category.toLowerCase().includes(query) ||
+        car.description.toLowerCase().includes(query)
+      );
+      displayFilteredCars(filteredCars);
+    }
+
+    function filterByCategory(category) {
+      const filteredCars = carData.filter(car => car.category === category);
+      displayFilteredCars(filteredCars);
+    }
+
+    function displayFilteredCars(cars) {
+      carsGrid.innerHTML = '';
+      if (cars.length === 0) {
+        carsGrid.innerHTML = '<div class="no-results">No cars found matching your search.</div>';
+        return;
+      }
+      cars.forEach(car => {
+        const carElement = createCarElement(car);
+        carsGrid.appendChild(carElement);
+      });
+    }
+
+    function formatNairaCompact(amount) {
+      try { return new Intl.NumberFormat('en-NG').format(amount); } catch (_) { return String(amount); }
+    }
+
+    function createCarElement(car) {
+      const carDiv = document.createElement('div');
+      carDiv.className = 'car-item';
+      carDiv.innerHTML = `
+        <h4>${car.name}</h4>
+        <p>${car.description}</p>
+        <div class="meta-row">
+          <span class="category">${car.category.charAt(0).toUpperCase() + car.category.slice(1)}</span>
+          ${car.price ? `<span class="price">₦${formatNairaCompact(car.price)} / day</span>` : ''}
+        </div>
+      `;
+      carDiv.addEventListener('click', () => {
+        searchModal.classList.remove('active');
+        searchInput.value = '';
+        selectAndScroll(car.name, car.category);
+      });
+      return carDiv;
+    }
+
+    function selectAndScroll(name, category) {
+      const categoryBtn = document.querySelector(`[data-category="${category}"]`);
+      if (categoryBtn) categoryBtn.click();
+      document.getElementById('rental').scrollIntoView({ behavior: 'smooth' });
+      // Try to find the exact card by title
+      const cards = Array.from(document.querySelectorAll('.car-card'));
+      const target = cards.find(c => c.querySelector('h3')?.textContent?.trim().toLowerCase() === name.toLowerCase());
+      if (target) {
+        setTimeout(() => {
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          const originalOutline = target.style.outline;
+          target.style.outline = '3px solid #ff9900';
+          target.style.outlineOffset = '2px';
+          setTimeout(() => { target.style.outline = originalOutline; }, 2000);
+        }, 200);
+      }
+    }
+
+    // Handle incoming query params from main page
+    window.addEventListener('load', () => {
+      const params = new URLSearchParams(window.location.search);
+      const category = params.get('category');
+      const q = params.get('q');
+      if (category) {
+        const btn = document.querySelector(`[data-category="${category}"]`);
+        if (btn) btn.click();
+      }
+      if (q) {
+        // Try select specific vehicle after category applied
+        setTimeout(() => selectAndScroll(q, category || 'suvs'), 250);
+      }
+    });
+  </script>
+</body>
+</html>
